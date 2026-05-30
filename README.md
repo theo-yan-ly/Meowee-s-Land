@@ -1,6 +1,6 @@
 # 🐱 Meowee's Land
 
-Created by **Theo Yan** (7 years old) as their very first vibe coding project! Theo loves building Legos, playing games, and vibe coding. 🧱🎮✨
+Created by **Theo Yan** (7 years old) as his very first vibe coding project! Theo loves building Legos, playing games, and vibe coding. 🧱🎮✨
 
 ---
 
