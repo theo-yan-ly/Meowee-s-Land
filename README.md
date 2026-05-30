@@ -1,6 +1,11 @@
 # 🐱 Meowee's Land
 
+Created by **Theo Yan** (7 years old) as their very first vibe coding project! Theo loves building Legos, playing games, and vibe coding. 🧱🎮✨
+
+---
+
 Welcome to **Meowee's Land**, a cozy top-down 2D adventure game built with HTML5 Canvas, Vanilla CSS, and JavaScript. 
+
 
 In this game, you control an adorable black-and-white cat named **Meowee**. Manage Meowee's needs (Hunger, Energy, Cleanliness), sow seeds, harvest crops, sell them for coins, shop at specialized Market boutiques, and read cookbooks!
 
